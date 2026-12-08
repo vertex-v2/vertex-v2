@@ -1,0 +1,8 @@
+[dxil]
+precompile_on_boot = true
+mesh_shader_fallback = true
+dynamic_resolution = true
+
+[memory]
+min_vram_gb = 8
+min_ram_gb = 16
